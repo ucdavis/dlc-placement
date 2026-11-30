@@ -40,6 +40,7 @@ if not settings.DEBUG:
         'django.contrib.staticfiles',
     # Third party apps    
         'crispy_forms',
+        'crispy_bootstrap3',
     # CAS apps
         'django_cas_ng',
     # CSV apps
@@ -54,6 +55,7 @@ if not settings.DEBUG:
     ]
     
     #Crispy form templates for bootstrap
+    CRISPY_ALLOWED_TEMPLATE_PACKS = 'bootstrap3'
     CRISPY_TEMPLATE_PACK = 'bootstrap3'
     
     MIDDLEWARE = [
@@ -179,8 +181,6 @@ if not settings.DEBUG:
     TIME_ZONE = 'UTC'
     
     USE_I18N = True
-    
-    USE_L10N = True
     
     USE_TZ = True
     

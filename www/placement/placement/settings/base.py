@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 # Third party apps    
     'crispy_forms',
+    'crispy_bootstrap3',
 # CAS apps
     'django_cas_ng',
 # CSV apps
@@ -55,6 +56,7 @@ INSTALLED_APPS = [
 ]
 
 #Crispy form templates for bootstrap
+CRISPY_ALLOWED_TEMPLATE_PACKS = 'bootstrap3'
 CRISPY_TEMPLATE_PACK = 'bootstrap3'
 
 MIDDLEWARE = [
@@ -181,8 +183,6 @@ LANGUAGE_CODE = 'en-us'
 TIME_ZONE = 'UTC'
 
 USE_I18N = True
-
-USE_L10N = True
 
 USE_TZ = True
 
